@@ -1,0 +1,35 @@
+我找到一个mini项目，准备明天尝试下：
+https://github.com/mrdbourke/simple-local-rag
+
+## 目前GitHub排名前10的项目：
+langchain-ai/langchain — 114k（通用 LLM 框架，广泛用于搭建 RAG 流程）。 
+[GitHub](https://github.com/langchain-ai/langchain)
+
+langgenius/dify — 111k（可视化工作流 + 内置完整 RAG 管线）。 
+[GitHub](https://github.com/langgenius/dify)
+
+open-webui/open-webui — 107k（本地/自托管对话 UI，内置检索与知识库 RAG）。 
+[GitHub](https://github.com/open-webui/open-webui)
+
+infiniflow/ragflow — 62.5k（专注文档理解与端到端 RAG 引擎）。
+
+zylon-ai/private-gpt — 56.5k（本地/离线检索问答的 RAG 应用）。 
+[GitHub](https://github.com/zylon-ai/private-gpt)
+
+Mintplex-Labs/anything-llm — 48k（一体化桌面/服务端应用，内置 RAG 与代理）。 
+[GitHub](https://github.com/Mintplex-Labs/anything-llm)
+
+run-llama/llama_index — 43.8k（RAG 架构与索引/检索组件库）。 
+[GitHub](https://github.com/run-llama/llama_index)
+
+FlowiseAI/Flowise — 42.7k（可视化搭建 Agent/RAG 流程）。 
+[GitHub](https://github.com/FlowiseAI/Flowise?utm_source=chatgpt.com)
+
+microsoft/graphrag — 27.3k（基于知识图谱的 GraphRAG 管线）。 
+[GitHub](https://github.com/microsoft/graphrag/releases?utm_source=chatgpt.com)
+
+deepset-ai/haystack — 21.9k（成熟的 RAG 框架/管线）。 
+[GitHub](https://github.com/deepset-ai/haystack)
+
+NirDiamant/RAG_Techniques — 20.1k（RAG 技术与策略实现合集）。 
+[GitHub](https://github.com/NirDiamant/RAG_Techniques)
