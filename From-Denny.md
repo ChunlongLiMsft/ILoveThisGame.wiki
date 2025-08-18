@@ -31,6 +31,10 @@ deepset-ai/haystack — 21.9k（成熟的 RAG 框架/管线）。
 NirDiamant/RAG_Techniques — 20.1k（RAG 技术与策略实现合集）。 
 [GitHub](https://github.com/NirDiamant/RAG_Techniques)
 
+# B站搞到的一些资料
+大模型全套资料→夸克网盘文件链接：https://pan.quark.cn/s/ef4f66a5ec0a
+大模型全套资料→百度网盘文件链接：https://pan.baidu.com/s/1Bbnw5tsK1b50oo2QfUiDqg?pwd=izg3
+
 # 数据集
 如果没有真实数据可以去[huggingface](https://huggingface.co/datasets),因为我们大概率是需要处理中文内容的。
 
