@@ -13,3 +13,11 @@ https://qwen.readthedocs.io/en/latest/
 # How to deploy LLM as a service
 
 https://docs.vllm.ai/en/latest/
+
+#Dify
+
+https://docs.dify.ai/en/introduction
+
+#LangChain How-To Docs
+
+https://python.langchain.com/docs/how_to/
