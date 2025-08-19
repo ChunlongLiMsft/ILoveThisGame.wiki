@@ -32,7 +32,3 @@ NirDiamant/RAG_Techniques — 20.1k（RAG 技术与策略实现合集）。
 # 难点
 按照目前的感觉难点是数据处理部分：
 数据清洗 → 分片 (Chunking) → 元数据添加 → 向量化 (Embedding) → 索引构建 (Indexing) → 用户提问 (Query Processing) → 检索 (Retrieval: Dense + Sparse) → 重排 (Reranking) → 上下文拼接 (Context Building) → 提示词注入 (Prompting) → 大模型生成 (LLM Generation) → 回答输出 (Answer + 引用/溯源) → 评估 & 反馈 (Evaluation & Feedback)
-
-# 测试
-我找到一个mini项目，准备明天尝试下：
-https://github.com/mrdbourke/simple-local-rag
