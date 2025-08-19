@@ -33,11 +33,11 @@ from llama_cpp import llama_print_system_info
 print(llama_print_system_info())  
 PY  
 
-### 下载本地 GGUF 模型
+## 下载本地 GGUF 模型
 pip install modelscope  
 modelscope download lmstudio-community/Qwen3-4B-Thinking-2507-GGUF Qwen3-4B-Thinking-2507-Q4_K_M.gguf --local_dir ./models/  
 
-### 本地加载测试（GPU 推理）  
+## 本地加载测试（GPU 推理）  
 python - <<'PY'  
 from llama_cpp import Llama  
 m = "/home/mei/models/Qwen3-4B-Thinking-2507-Q4_K_M.gguf"  
@@ -51,12 +51,12 @@ out = llm("用一句中文介绍你自己。", max_tokens=64)
 print(out["choices"][0]["text"])  
 PY  
 
-### 最小 RAG 依赖
+## 最小 RAG 依赖
 source ~/rag-env/bin/activate  
 pip install -U llama-index chromadb sentence-transformers FlagEmbedding  
 pip install -U langchain langchain-community chromadb "sentence-transformers>=2.6.1"  
 
-### 在 WSL 里建两篇中文文档做样本
+## 在 WSL 里建两篇中文文档做样本
 mkdir -p ~/rag-sanity/kb  
 cat > ~/rag-sanity/kb/rag_intro.md <<'EOF'  
 RAG（Retrieval-Augmented Generation，检索增强生成）是一种把外部知识库检索结果提供给大语言模型的方法。  
@@ -68,7 +68,7 @@ Azure Storage 账户支持多种服务，如Blob、File、Queue、Table。
 若需Data Lake Storage Gen2能力，应选择“通用v2（General-purpose v2）”或“BlobStorage”类型并启用分层命名空间。  
 EOF  
 
-### RAG 最小验证脚本  
+## RAG 最小验证脚本  
 保存为 ~/rag-sanity/rag_sanity.py（把 model_path 改成你的 GGUF 实际路径）  
 
 ```python
@@ -174,7 +174,7 @@ if __name__ == "__main__":
     ask("太阳距离地球有多远？请给出确切公里数。")
 ```
 
-### 运行
+## 运行
 cd ~/rag-sanity  
 source ~/rag-env/bin/activate  
 python rag_sanity.py  
